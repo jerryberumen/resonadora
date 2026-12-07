@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>resonadora — High-End Post-Production &amp; Finishing Studio</title>
+  <meta
+    name="description"
+    content="resonadora is a boutique post-production and finishing studio. You hold the story; we wrestle the ten thousand tiny details—sound, color, edit, and finishing—so it actually lands."
+  />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="resonadora — You tell the story. We sweat the 0.04 seconds." />
+  <meta
+    property="og:description"
+    content="High-end post-production, sound design, color grading, and finishing. Made by humans with sharp eyes and stubbornly good ears."
+  />
+  <meta property="og:image" content="./assets/reel-hero.jpg" />
+  <meta name="theme-color" content="#132810" />
+
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+
+  <!-- Typography: Plus Jakarta Sans (clean humanist display/body), Instrument Serif (human warmth), JetBrains Mono (studio precision) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       Header — Minimal Studio Navigation
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="resonadora home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-wordmark">resonadora</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#lab">The Details</a>
+        <a href="#craft">Four Rooms</a>
+        <a href="#ethos">How We Run</a>
+        <a href="#contact">Talk</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="sound-toggle"
+          id="ui-sound-toggle"
+          aria-pressed="false"
+          title="Toggle subtle tactile UI sound"
+        >
+          <span class="eq-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="sound-toggle-label">UI Audio: Off</span>
+        </button>
+
+        <a href="#contact" class="btn btn--primary">Book a Room &rarr;</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <a href="#work">Work</a>
+    <a href="#lab">The Details</a>
+    <a href="#craft">Four Rooms</a>
+    <a href="#ethos">How We Run</a>
+    <a href="#contact">Start a Project</a>
+  </div>
+
+  <main id="top">
+    <!-- ====================================================================
+         Hero — Confident Editorial Authority + Media-Forward Showreel Stage
+         ==================================================================== -->
+    <section class="hero">
+      <canvas class="hero-canvas" id="resonance-canvas" aria-hidden="true"></canvas>
+
+      <div class="container">
+        <!-- NLE / DAW Timeline Header Rail -->
+        <div class="timecode-rail">
+          <div class="timecode-group">
+            <span class="eyebrow">
+              <span class="eyebrow-dot eyebrow-dot--pulse" aria-hidden="true"></span>
+              Rooms Open for Booking
+            </span>
+            <span class="tc-sep" aria-hidden="true">/</span>
+            <span>POST-PRODUCTION &amp; FINISHING</span>
+          </div>
+
+          <div class="timecode-group">
+            <span>TC <strong class="tc-live" id="hero-timecode">01:00:00:00</strong></span>
+            <span class="tc-sep" aria-hidden="true">&middot;</span>
+            <span>24.00 FPS</span>
+            <span class="tc-sep" aria-hidden="true">&middot;</span>
+            <span>-24 LKFS / ACEScct</span>
+          </div>
+        </div>
+
+        <!-- Primary Typographic Lockup -->
+        <div class="hero-grid">
+          <h1 class="hero-headline">
+            You tell the story.<br />
+            We sweat the <span class="serif-italic">0.04 seconds</span><br />
+            that make it land.
+          </h1>
+
+          <div class="hero-aside">
+            <p class="hero-lead">
+              Nobody walks out of a screening raving about a three-frame audio pre-lap, a de-hissed lapel mic, or why skin tones in scene four suddenly feel like memory. <strong>They just feel it.</strong> That&rsquo;s our job. You stay with the big idea&mdash;we solve the ten thousand tiny, stubborn details so your story actually survives delivery.
+            </p>
+
+            <div class="hero-cta-row">
+              <button
+                type="button"
+                class="btn btn--primary"
+                data-open-project="showreel"
+              >
+                &#9654; Play 90s Showreel
+              </button>
+              <a href="#lab" class="btn btn--ghost">Test the Details &darr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Widescreen Media-Forward Showreel Stage -->
+        <div
+          class="showreel-stage"
+          role="button"
+          tabindex="0"
+          data-open-project="showreel"
+          aria-label="Play Resonadora 90-second finishing showreel"
+        >
+          <img
+            src="./assets/reel-hero.jpg"
+            alt="Resonadora boutique mixing and color grading console bathed in deep forest shadows and soft lavender rim light"
+          />
+
+          <div class="showreel-scrim">
+            <div class="frame-hud-top">
+              <span class="frame-pill">
+                <span class="eyebrow-dot eyebrow-dot--pulse" style="color: var(--green-200)"></span>
+                REEL_2026_MASTER_V4.MOV
+              </span>
+              <span class="frame-pill">01:30 &middot; 4K ANAMORPHIC &middot; STEREO / 5.1</span>
+            </div>
+
+            <div class="showreel-center-play" aria-hidden="true">
+              <span class="play-circle">&#9654;</span>
+              <span class="play-label">
+                <strong>Watch the Proof</strong>
+                <span>90 SECONDS &middot; SOUND ON RECOMMENDED</span>
+              </span>
+            </div>
+
+            <div class="frame-hud-bottom">
+              <p class="showreel-caption">
+                A 90-second tour of the micro-decisions audiences never name&mdash;and clients never want to live without again.
+              </p>
+              <div class="showreel-specs">
+                SOUND &middot; COLOR &middot; EDIT &middot; INVISIBLE FINISH
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Studio Credo Strip -->
+        <div class="hero-marquee">
+          <span>MADE BY HUMANS WHO STILL ARGUE ABOUT 0.5 dB AT 11PM</span>
+          <div class="marquee-items">
+            <span>Sound Design &amp; Mix</span>
+            <span>Color Grading</span>
+            <span>Editorial Pacing</span>
+            <span>Invisible Cleanup &amp; Delivery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 1: Selected Work (Machine / Zelig / Barking Owl Grid)
+         ==================================================================== -->
+    <section class="section-work" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              01 / Selected Work
+            </span>
+            <h2 class="section-title">
+              Proof in the <span class="serif-italic">fine print.</span>
+            </h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter work by discipline">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-pill" data-filter="sound" role="tab" aria-selected="false">Sound &amp; Mix</button>
+            <button type="button" class="filter-pill" data-filter="color" role="tab" aria-selected="false">Color &amp; Look</button>
+            <button type="button" class="filter-pill" data-filter="edit" role="tab" aria-selected="false">Editorial</button>
+            <button type="button" class="filter-pill" data-filter="finish" role="tab" aria-selected="false">Invisible Finish</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="work-grid">
+          <!-- Project 1 -->
+          <article
+            class="work-card reveal"
+            data-categories="color sound edit"
+            data-open-project="solstice"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect case study: Before the Breath for Atelier Kora"
+          >
+            <div class="work-media">
+              <img
+                src="./assets/work-solstice.jpg"
+                alt="Solitary contemporary dancer paused mid-breath in a brutalist courtyard at twilight"
+                loading="lazy"
+              />
+              <div class="work-overlay">
+                <div class="work-top-meta">
+                  <div class="work-tags">
+                    <span class="tag">Sound &amp; Mix</span>
+                    <span class="tag">Color Grade</span>
+                  </div>
+                  <span class="work-tc">00:01:12:08</span>
+                </div>
+                <span class="work-hover-cta">Inspect Details &rarr;</span>
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div class="work-title-row">
+                <h3 class="work-title">Before the Breath</h3>
+                <span class="work-client">Atelier Kora &middot; Dir. M. Reyes</span>
+              </div>
+              <p class="work-detail-note">
+                <span>Detail Solved</span>
+                Stripped out a diesel generator humming outside the courtyard and rebuilt the room&rsquo;s acoustic air from four bare footsteps on wet stone.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article
+            class="work-card reveal"
+            data-categories="sound finish color"
+            data-open-project="velvet"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect case study: Surface Tension for Veloce Electric"
+          >
+            <div class="work-media">
+              <img
+                src="./assets/work-velvet.jpg"
+                alt="Macro night cinematography of rain droplets vibrating on obsidian-green sculpted metal under violet city lights"
+                loading="lazy"
+              />
+              <div class="work-overlay">
+                <div class="work-top-meta">
+                  <div class="work-tags">
+                    <span class="tag">Sonic Design</span>
+                    <span class="tag">Invisible Finish</span>
+                  </div>
+                  <span class="work-tc">00:00:45:19</span>
+                </div>
+                <span class="work-hover-cta">Inspect Details &rarr;</span>
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div class="work-title-row">
+                <h3 class="work-title">Surface Tension</h3>
+                <span class="work-client">Veloce EV &middot; Global Launch</span>
+              </div>
+              <p class="work-detail-note">
+                <span>Detail Solved</span>
+                Painted out 14 crew reflections inside curved rain droplets and layered contact-mic cello harmonics to make silence feel electric.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article
+            class="work-card reveal"
+            data-categories="sound edit"
+            data-open-project="echo"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect case study: Rosin & Wood for Meridian Film"
+          >
+            <div class="work-media">
+              <img
+                src="./assets/work-echo.jpg"
+                alt="Intimate documentary close-up of a cellist's hands and bow hovering over rosin-dusted dark wood strings"
+                loading="lazy"
+              />
+              <div class="work-overlay">
+                <div class="work-top-meta">
+                  <div class="work-tags">
+                    <span class="tag">Editorial</span>
+                    <span class="tag">5.1 Mix</span>
+                  </div>
+                  <span class="work-tc">00:14:08:03</span>
+                </div>
+                <span class="work-hover-cta">Inspect Details &rarr;</span>
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div class="work-title-row">
+                <h3 class="work-title">Rosin &amp; Wood</h3>
+                <span class="work-client">Meridian Docs &middot; Short Film</span>
+              </div>
+              <p class="work-detail-note">
+                <span>Detail Solved</span>
+                Held a single cut 11 frames longer than the rough assembly&mdash;just enough time for the musician&rsquo;s inhale to break your heart.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article
+            class="work-card reveal"
+            data-categories="color edit finish"
+            data-open-project="drift"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect case study: Northbound for Solen Outerwear"
+          >
+            <div class="work-media">
+              <img
+                src="./assets/work-drift.jpg"
+                alt="Silhouetted traveler amidst wind-swept wild coastal grass looking toward a pale mint and orchid twilight horizon"
+                loading="lazy"
+              />
+              <div class="work-overlay">
+                <div class="work-top-meta">
+                  <div class="work-tags">
+                    <span class="tag">Color Pipeline</span>
+                    <span class="tag">Finish &amp; QC</span>
+                  </div>
+                  <span class="work-tc">00:02:00:00</span>
+                </div>
+                <span class="work-hover-cta">Inspect Details &rarr;</span>
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div class="work-title-row">
+                <h3 class="work-title">Northbound</h3>
+                <span class="work-client">Solen Field &middot; Campaign Film</span>
+              </div>
+              <p class="work-detail-note">
+                <span>Detail Solved</span>
+                Matched four different cameras shot across six days of erratic coastal weather into one seamless, quiet twilight you can almost smell.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 2: Interactive "The Invisible Details" Lab (Deep Aubergine)
+         ==================================================================== -->
+    <section class="section-lab" id="lab">
+      <div class="container">
+        <div class="lab-intro reveal">
+          <span class="eyebrow eyebrow--orchid">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            02 / The Micro-Detail Lab
+          </span>
+          <h2 class="section-title">
+            Post-production is <span class="serif-italic">death by a thousand paper cuts.</span> Good thing we love scissors.
+          </h2>
+          <p>
+            People think finishing is just &ldquo;making it look and sound nice.&rdquo; Really, it&rsquo;s dozens of quiet fixes nobody mentions&mdash;until one of them is missing. Toggle the layers below (and turn on the studio synth if you have headphones) to feel how fast raw footage turns into cinema.
+          </p>
+        </div>
+
+        <div class="lab-console reveal">
+          <!-- Monitor Preview -->
+          <div class="lab-monitor-wrap">
+            <div class="lab-monitor has-color has-halation has-master" id="lab-monitor">
+              <img
+                src="./assets/work-solstice.jpg"
+                alt="Interactive color grading and acoustic finishing preview monitor"
+                class="lab-monitor-img"
+              />
+              <canvas class="lab-visualizer" id="lab-visualizer" aria-hidden="true"></canvas>
+              <div class="letterbox-top" aria-hidden="true"></div>
+              <div class="letterbox-bottom" aria-hidden="true"></div>
+
+              <div class="lab-hud">
+                <div class="lab-hud-row">
+                  <span class="lab-badge lab-badge--active" id="lab-state-badge">RESONADORA MASTER &middot; 5/5 LAYERS</span>
+                  <span class="lab-badge" id="lab-audio-badge">AUDIO ENGINE: STANDBY</span>
+                </div>
+                <div class="lab-hud-row">
+                  <span class="lab-badge" id="lab-color-spec">ACEScct &middot; 35MM HALATION</span>
+                  <span class="lab-badge" id="lab-aspect-spec">2.39:1 SCOPE LOCK</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lab-meters">
+              <div class="meter-box">
+                <span class="meter-label">Color Pipeline</span>
+                <span class="meter-val" id="meter-color">Graded + Halation</span>
+              </div>
+              <div class="meter-box">
+                <span class="meter-label">Loudness Target</span>
+                <span class="meter-val" id="meter-loudness">-24.0 LKFS Locked</span>
+              </div>
+              <div class="meter-box">
+                <span class="meter-label">Active Micro-Fixes</span>
+                <span class="meter-val" id="meter-count">5 / 5 Engaged</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Finishing Desk Controls -->
+          <div class="lab-controls">
+            <div class="lab-master-bar">
+              <div class="ab-group" role="group" aria-label="Master bypass toggle">
+                <button type="button" class="ab-btn ab-btn--raw" id="btn-raw">Raw Cut (Bypass)</button>
+                <button type="button" class="ab-btn is-active" id="btn-master">Resonadora Master</button>
+              </div>
+
+              <button type="button" class="lab-audio-btn" id="lab-audio-toggle" aria-pressed="false">
+                <span aria-hidden="true">&#9834;</span>
+                <span id="lab-audio-label">Hear Stems</span>
+              </button>
+            </div>
+
+            <div class="stem-list">
+              <button type="button" class="stem-switch" data-stem="color" aria-pressed="true">
+                <span class="stem-num">01</span>
+                <span class="stem-copy">
+                  <strong>Film Color &amp; Halation</strong>
+                  <span>Pulls emotion out of flat Log-C without looking &ldquo;filtered.&rdquo;</span>
+                </span>
+                <span class="toggle-pill" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="stem-switch" data-stem="sub" aria-pressed="true">
+                <span class="stem-num">02</span>
+                <span class="stem-copy">
+                  <strong>Sub-Harmonic Weight</strong>
+                  <span>The 48Hz chest-level resonance you feel before you hear it.</span>
+                </span>
+                <span class="toggle-pill" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="stem-switch" data-stem="air" aria-pressed="true">
+                <span class="stem-num">03</span>
+                <span class="stem-copy">
+                  <strong>Room Tone &amp; Acoustic Air</strong>
+                  <span>Replaces sterile digital silence with a room that actually breathes.</span>
+                </span>
+                <span class="toggle-pill" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="stem-switch" data-stem="rhythm" aria-pressed="true">
+                <span class="stem-num">04</span>
+                <span class="stem-copy">
+                  <strong>Frame-Lock Pacing</strong>
+                  <span>Micro-timing harmonic swells to hit on the exact breath of a cut.</span>
+                </span>
+                <span class="toggle-pill" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="stem-switch" data-stem="master" aria-pressed="true">
+                <span class="stem-num">05</span>
+                <span class="stem-copy">
+                  <strong>Final Master Glue &amp; Spec Lock</strong>
+                  <span>2.39:1 framing, broadcast loudness, and zero QC rejection surprises.</span>
+                </span>
+                <span class="toggle-pill" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <p class="lab-footnote">
+              Tip: Hit &ldquo;Hear Stems&rdquo; and flick Raw Cut vs. Master&mdash;everything here is synthesized live in your browser. Imagine what we do with real cinema stems.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 3: Four Rooms / Capabilities Ledger (Sage Paper + Contours)
+         ==================================================================== -->
+    <section class="section-craft" id="craft">
+      <div class="contour-accent-top" aria-hidden="true"></div>
+      <div class="contour-accent-bottom" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow eyebrow--dark">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              03 / Four Rooms, One Obsessive Brain
+            </span>
+            <h2 class="section-title">
+              Everything between picture lock and <span class="serif-italic">goosebumps.</span>
+            </h2>
+          </div>
+
+          <p class="section-sub">
+            No handoffs across four vendors who never talk to each other. Our colorists sit beside our mixers, and our editors sit beside both&mdash;so the cut, tone, and sound pull in the exact same direction.
+          </p>
+        </div>
+
+        <div class="craft-ledger reveal" id="craft-ledger">
+          <!-- Room 01 -->
+          <div class="craft-item is-open">
+            <button type="button" class="craft-trigger" aria-expanded="true">
+              <span class="craft-index">ROOM 01</span>
+              <span class="craft-name">Sound Design &amp; Mixing</span>
+              <span class="craft-hook">&ldquo;If the mix is good, nobody notices the mix.&rdquo;</span>
+              <span class="craft-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="craft-panel">
+              <div class="craft-panel-inner">
+                <div class="craft-panel-grid">
+                  <p class="craft-desc">
+                    Half of what people &ldquo;see&rdquo; on screen is actually what their ears just told them to feel. We rescue impossible production dialogue, record bespoke tactile Foley, and mix spatial soundscapes that translate cleanly from a Dolby theater down to someone&rsquo;s AirPods on a noisy train.
+                  </p>
+                  <div class="craft-list-wrap">
+                    <span class="craft-list-label">Tiny Details We Obsess Over</span>
+                    <div class="craft-chips">
+                      <span class="craft-chip">Dialogue Restoration</span>
+                      <span class="craft-chip">Bespoke Foley &amp; SFX</span>
+                      <span class="craft-chip">5.1 / Atmos / Stereo Mix</span>
+                      <span class="craft-chip">Sonic Branding</span>
+                      <span class="craft-chip">Broadcast Loudness Compliance</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Room 02 -->
+          <div class="craft-item">
+            <button type="button" class="craft-trigger" aria-expanded="false">
+              <span class="craft-index">ROOM 02</span>
+              <span class="craft-name">Color Grading &amp; Look Dev</span>
+              <span class="craft-hook">&ldquo;Emotion disguised as math.&rdquo;</span>
+              <span class="craft-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="craft-panel">
+              <div class="craft-panel-inner">
+                <div class="craft-panel-grid">
+                  <p class="craft-desc">
+                    Great color never screams &ldquo;look at this LUT!&rdquo; It protects human skin tones, builds subtle contrast hierarchy so the eye lands exactly where the director intended, and unifies four mismatched cameras into a single unmistakable world.
+                  </p>
+                  <div class="craft-list-wrap">
+                    <span class="craft-list-label">Tiny Details We Obsess Over</span>
+                    <div class="craft-chips">
+                      <span class="craft-chip">Custom Show Looks &amp; LUTs</span>
+                      <span class="craft-chip">ACEScct 4K/8K Pipelines</span>
+                      <span class="craft-chip">Organic Film Emulation</span>
+                      <span class="craft-chip">Skin-Tone Continuity</span>
+                      <span class="craft-chip">HDR &amp; Rec.709 Trim Passes</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Room 03 -->
+          <div class="craft-item">
+            <button type="button" class="craft-trigger" aria-expanded="false">
+              <span class="craft-index">ROOM 03</span>
+              <span class="craft-name">Editorial &amp; Narrative Pacing</span>
+              <span class="craft-hook">&ldquo;Killing darlings kindly.&rdquo;</span>
+              <span class="craft-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="craft-panel">
+              <div class="craft-panel-inner">
+                <div class="craft-panel-grid">
+                  <p class="craft-desc">
+                    Cutting is songwriting with time. Whether it&rsquo;s a 12-minute documentary or a :15 cutdown that still needs to feel human instead of lobotomized, we find the hidden breath inside your footage and trim everything that steals momentum from the truth.
+                  </p>
+                  <div class="craft-list-wrap">
+                    <span class="craft-list-label">Tiny Details We Obsess Over</span>
+                    <div class="craft-chips">
+                      <span class="craft-chip">Offline &amp; Online Editorial</span>
+                      <span class="craft-chip">Commercial Cutdown Architecture</span>
+                      <span class="craft-chip">Rhythm &amp; Breath Surgery</span>
+                      <span class="craft-chip">Director&rsquo;s Cuts</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Room 04 -->
+          <div class="craft-item">
+            <button type="button" class="craft-trigger" aria-expanded="false">
+              <span class="craft-index">ROOM 04</span>
+              <span class="craft-name">Invisible Finishing &amp; Delivery</span>
+              <span class="craft-hook">&ldquo;The unglamorous work that saves launch day.&rdquo;</span>
+              <span class="craft-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="craft-panel">
+              <div class="craft-panel-inner">
+                <div class="craft-panel-grid">
+                  <p class="craft-desc">
+                    Boom shadow in the best take? Reflection of the DP in the sunglasses? Twenty-six bizarre broadcast delivery specs due by 4pm Friday? Hand it over. We do clean paint-out, crisp typography supers, conform, and bulletproof QC so you actually sleep before launch.
+                  </p>
+                  <div class="craft-list-wrap">
+                    <span class="craft-list-label">Tiny Details We Obsess Over</span>
+                    <div class="craft-chips">
+                      <span class="craft-chip">Clean-Up &amp; Rig Paint-Out</span>
+                      <span class="craft-chip">Natural Beauty &amp; Screen Comps</span>
+                      <span class="craft-chip">Title &amp; End-Card Finishing</span>
+                      <span class="craft-chip">DCP, Broadcast &amp; Social Masters</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 4: Philosophy & Human Ethos (Brindle Authority × State Warmth)
+         ==================================================================== -->
+    <section class="section-ethos" id="ethos">
+      <span class="brand-mark ethos-watermark" aria-hidden="true"></span>
+
+      <div class="container">
+        <div class="ethos-header reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            04 / How We Run
+          </span>
+          <h2 class="section-title">
+            No diva mixers. No mystery invoices. Just <span class="serif-italic">grown-ups</span> who care deeply about the frame.
+          </h2>
+        </div>
+
+        <div class="ethos-pillars">
+          <article class="pillar-card reveal">
+            <span class="pillar-num">TRUTH 01</span>
+            <h3>You guard the story. We guard the margins.</h3>
+            <p>
+              You shouldn&rsquo;t have to Google what ITU-R BS.1770 loudness compliance means at 9pm on a Thursday. That&rsquo;s literally why we exist. Stay focused on the emotion, the client, and the performance&mdash;we&rsquo;ll absorb the technical chaos.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-num">TRUTH 02</span>
+            <h3>Honest scope beats polite disasters.</h3>
+            <p>
+              We quote for the real work up front, speak up early if a note is quietly hurting your pacing, and never hide behind jargon to justify a line item. Being direct is way kinder than nodding politely until a deadline catches fire.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-num">TRUTH 03</span>
+            <h3>Made by humans, for humans with feelings.</h3>
+            <p>
+              Software gets faster every Tuesday. Taste still requires a pulse. We bring twenty years of dark-room muscle memory, ridiculously good coffee, and a slightly embarrassing amount of joy when a two-frame crossfade finally clicks.
+            </p>
+          </article>
+        </div>
+
+        <div class="ethos-quote reveal">
+          <blockquote>
+            &ldquo;The tiny details aren&rsquo;t extra credit. They&rsquo;re the quiet reason someone puts their phone down and actually stays for the ending.&rdquo;
+          </blockquote>
+          <div>
+            <cite>resonadora studio rule #01</cite>
+            <span class="mono" style="font-size: 0.72rem; color: var(--neutral-300); display: block; margin-top: 0.35rem;">
+              EGOS AT THE DOOR &middot; HEADPHONES ON
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 5: Contact ("Pull Up a Chair") & Architectural Footer
+         ==================================================================== -->
+    <section class="section-contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-left reveal">
+            <span class="eyebrow eyebrow--orchid">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              05 / Start a Conversation
+            </span>
+            <h2 class="section-title">
+              Got a rough cut, a half-baked deck, or a <span class="serif-italic">mild crisis?</span> Pull up a chair.
+            </h2>
+            <p class="contact-copy">
+              Ask anything. Zero judgement, zero pretentious agency runaround. Tell us what you&rsquo;re building, when it needs to breathe, and which parts are currently keeping you up at night. You&rsquo;ll hear back from a real producer and finishing lead&mdash;usually before your next coffee gets cold.
+            </p>
+
+            <div class="direct-email-card">
+              <div>
+                <span class="direct-email-label">Direct Studio Desk</span>
+                <a href="mailto:hello@resonadora.studio" class="direct-email-address" id="studio-email">
+                  hello@resonadora.studio
+                </a>
+              </div>
+              <button type="button" class="copy-btn" id="copy-email-btn">Copy Email</button>
+            </div>
+
+            <div class="studio-clocks">
+              <div class="clock-card">
+                <span class="clock-city">Los Angeles &middot; Suite A</span>
+                <span class="clock-time" id="clock-la">--:--:--</span>
+              </div>
+              <div class="clock-card">
+                <span class="clock-city">London &middot; Suite B</span>
+                <span class="clock-time" id="clock-ldn">--:--:--</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Project Brief Form -->
+          <div class="contact-form-card reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="f-name">Your Name</label>
+                  <input id="f-name" name="name" type="text" placeholder="Alex Rivera" required />
+                </div>
+
+                <div class="field">
+                  <label for="f-email">Email</label>
+                  <input id="f-email" name="email" type="email" placeholder="alex@studio.com" required />
+                </div>
+
+                <div class="field field--full">
+                  <label>Where is the project right now?</label>
+                  <div class="stage-pills" id="stage-pills">
+                    <button type="button" class="stage-pill is-selected" data-stage="Still Writing / Bidding">Still Writing</button>
+                    <button type="button" class="stage-pill" data-stage="In Production">In Production</button>
+                    <button type="button" class="stage-pill" data-stage="Rough Cut Ready">Rough Cut Ready</button>
+                    <button type="button" class="stage-pill" data-stage="On Fire — Send Help">On Fire &mdash; Send Help</button>
+                  </div>
+                  <input type="hidden" name="stage" id="f-stage" value="Still Writing / Bidding" />
+                </div>
+
+                <div class="field field--full">
+                  <label for="f-brief">Tell us the story (and the deadline)</label>
+                  <textarea
+                    id="f-brief"
+                    name="brief"
+                    rows="4"
+                    placeholder="60s brand film + cutdowns, needs sound design, 5.1 mix, and color grade. Rough cut lands next Tuesday..."
+                    required
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <span class="form-hint">Direct to our finishing producers. No spam, ever.</span>
+                <button type="submit" class="btn btn--primary">Send the Note &rarr;</button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Architectural Footer -->
+        <footer class="site-footer">
+          <div class="footer-giant">
+            <a href="#top" class="footer-wordmark-wrap" aria-label="Back to top">
+              <span class="brand-mark" aria-hidden="true"></span>
+              <span class="footer-wordmark">resonadora</span>
+            </a>
+
+            <a href="#top" class="btn btn--ghost">Back to Top &uarr;</a>
+          </div>
+
+          <div class="footer-bottom">
+            <span>&copy; <span id="year">2026</span> resonadora. Made by humans with good ears.</span>
+            <div class="footer-links">
+              <a href="#work">Work</a>
+              <a href="#lab">The Lab</a>
+              <a href="#craft">Four Rooms</a>
+              <a href="https://vimeo.com" target="_blank" rel="noopener noreferrer">Vimeo</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Case Study / Showreel Theater Modal
+       ====================================================================== -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span class="eyebrow" id="modal-eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          CASE STUDY
+        </span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-stage" id="modal-stage">
+        <img src="./assets/reel-hero.jpg" alt="" id="modal-img" />
+        <div class="modal-player-bar">
+          <div class="modal-scrubber" id="modal-scrubber" role="slider" aria-label="Playback progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="modal-scrubber-fill" id="modal-scrubber-fill"></div>
+          </div>
+          <div class="modal-player-controls">
+            <button type="button" class="modal-play-btn" id="modal-play-btn">&#9654; Play Sonic Preview</button>
+            <span id="modal-timecode">00:00:00:00 / 00:01:30:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="modal-title" id="modal-title">Resonadora 2026 Showreel</h3>
+        <div class="modal-split">
+          <div class="modal-col">
+            <h4>What the Audience Felt</h4>
+            <p id="modal-felt"></p>
+          </div>
+          <div class="modal-col modal-col--details">
+            <h4>The Tiny Details We Quietly Solved</h4>
+            <p id="modal-solved"></p>
+          </div>
+        </div>
+        <div class="modal-specs" id="modal-specs"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>

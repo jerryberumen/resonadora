@@ -1,0 +1,89 @@
+/* ==========================================================================
+   resonadora — Design System Tokens
+   Derived directly from the official Resonadora Figma palette & brand sheet
+   ========================================================================== */
+
+:root {
+  /* --- Brand Palette: Greens --- */
+  --green-100: #D6FAD3;
+  --green-200: #8AEB7C;
+  --green-300: #70C064;
+  --green-400: #57974D;
+  --green-500: #3F6F38;
+  --green-600: #284A23;
+  --green-900: #132810;
+
+  /* --- Brand Palette: Purples --- */
+  --purple-100: #F5EBF7;
+  --purple-200: #DEBAE5;
+  --purple-300: #C988D3;
+  --purple-400: #A85DB3;
+  --purple-500: #794181;
+  --purple-600: #4D2852;
+  --purple-900: #251028;
+
+  /* --- Brand Palette: Neutrals --- */
+  --neutral-100: #EEF1EE;
+  --neutral-200: #CFD8CF;
+  --neutral-300: #A8B0A8;
+  --neutral-400: #848A84;
+  --neutral-500: #616661;
+  --neutral-600: #404340;
+  --neutral-900: #222422;
+
+  /* --- Semantic Surface & Ink Tokens --- */
+  --surface-forest: var(--green-900);
+  --surface-forest-elevated: #193315;
+  --surface-aubergine: var(--purple-900);
+  --surface-aubergine-elevated: #311635;
+  --surface-paper: var(--neutral-100);
+  --surface-charcoal: var(--neutral-900);
+
+  --ink-on-dark: var(--neutral-100);
+  --ink-on-dark-muted: var(--neutral-300);
+  --ink-on-dark-subtle: var(--neutral-400);
+  --ink-on-light: var(--green-900);
+  --ink-on-light-muted: var(--neutral-500);
+
+  --accent-signal: var(--green-200);
+  --accent-signal-soft: var(--green-100);
+  --accent-orchid: var(--purple-300);
+  --accent-lilac: var(--purple-200);
+
+  --border-on-dark: rgba(207, 216, 207, 0.14);
+  --border-on-dark-strong: rgba(207, 216, 207, 0.28);
+  --border-on-light: rgba(19, 40, 16, 0.14);
+  --border-on-light-strong: rgba(19, 40, 16, 0.28);
+
+  /* --- Typography --- */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* --- Type Scale --- */
+  --text-xs: 0.72rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.45rem;
+  --text-2xl: clamp(1.75rem, 2.6vw, 2.5rem);
+  --text-3xl: clamp(2.25rem, 4.2vw, 3.85rem);
+  --text-hero: clamp(2.85rem, 6.2vw, 5.75rem);
+
+  /* --- Spacing & Layout --- */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-pad: clamp(4.75rem, 9.5vw, 8.75rem);
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* --- Motion --- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-tactile: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 360ms;
+  --dur-slow: 650ms;
+}
